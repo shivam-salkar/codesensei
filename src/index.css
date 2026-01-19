@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme {
+  --color-dark-bg: oklch(0.15 0 0);
+  --color-dark-surface: oklch(0.2 0 0);
+}
+
+@variant dark (&:where(.dark, .dark *));
